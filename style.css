@@ -89,3 +89,97 @@ body {
 .card-buttons button:hover {
     background-color: #ddd;
 }
+
+/* New Card Content Styles */
+.card h4 {
+    margin-top: 0;
+    color: #3f51b5;
+}
+
+.card p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.card .description {
+    color: #555;
+    font-style: italic;
+    font-size: 0.85em;
+    margin-top: 10px;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+    padding-top: 60px;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Form Styles */
+#saas-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#saas-form label {
+    font-weight: bold;
+    color: #333;
+}
+
+#saas-form input,
+#saas-form select,
+#saas-form textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-family: 'Roboto', sans-serif;
+}
+
+#saas-form button {
+    background-color: #5c6bc0;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#saas-form button:hover {
+    background-color: #3f51b5;
+}
